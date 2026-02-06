@@ -1,0 +1,124 @@
+﻿<!--Cameron Webb, Index.cshtml-->
+
+@{
+    // Sets the page title that appears in the browser tab and is used in the _Layout
+    ViewData["Title"] = "Home Page";
+}
+
+<!-- Hero banner section at the top of the page with white text and vertical padding -->
+<div class="hero-section text-center text-white py-5">
+    <div class="container">
+        <!-- Main page heading with extra large display font and bold weight -->
+        <h1 class="display-3 fw-bold mb-3">The Art of Digging Holes</h1>
+        <!-- Hero subtitle with lead paragraph styling and larger font size -->
+        <p class="lead fs-4">Exploring my passion for excavation and backyard projects</p>
+    </div>
+</div>
+
+<!-- Main content container with vertical margin -->
+<div class="container my-5">
+    <div class="row">
+        <!-- Column that takes 10/12 width on large screens and centers horizontally -->
+        <div class="col-lg-10 mx-auto">
+
+            <!-- Introduction section with brown gradient background -->
+            <section class="intro-section mb-5 p-4">
+                <!-- Introductory paragraph centered with larger font size -->
+                <p class="fs-4 text-center mb-0">
+                    What started as a simple weekend project has evolved into a deeply rewarding hobby.
+                    There's something profoundly satisfying about the rhythm of the shovel, the connection
+                    to the earth, and the tangible progress of each dig.
+                </p>
+            </section>
+
+            <!-- First content row with image on left, text on right -->
+            <div class="row mb-5 align-items-center">
+                <!-- Image column - 6/12 width on medium+ screens -->
+                <div class="col-md-6 mb-4">
+                    <!-- Image wrapper provides hover effects and overlay -->
+                    <div class="image-wrapper">
+                        <!-- First hole digging image with Bootstrap responsive class and rounded corners -->
+                        <img src="~/img/diggingHoles.jpg" class="img-fluid rounded-3 shadow-lg" alt="Backyard hole excavation">
+                    </div>
+                </div>
+                <!-- Text content column - 6/12 width on medium+ screens -->
+                <div class="col-md-6 mb-4">
+                    <!-- White card with border and hover effect -->
+                    <div class="content-card p-4">
+                        <!-- Badge container -->
+                        <div class="icon-badge mb-3">
+                            <!-- Green success badge labeled "My Journey" -->
+                            <span class="badge bg-success px-3 py-2">My Journey</span>
+                        </div>
+                        <!-- Section heading with primary color (black in this design) -->
+                        <h2 class="h3 mb-3 text-primary">Why I Dig</h2>
+                        <!-- Content paragraph with larger font size -->
+                        <p class="fs-5">
+                            Each hole represents a journey of planning, physical effort, and achievement.
+                            Whether it's preparing for a garden bed, installing a post, or simply the
+                            meditative process of excavation, every project teaches patience and precision.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Process section with green gradient background -->
+            <section class="process-section mb-5 p-5 rounded-3">
+                <!-- Section heading centered with primary color -->
+                <h2 class="h2 mb-4 text-center text-primary">The Process</h2>
+                <!-- Centered paragraph describing the digging process -->
+                <p class="fs-5 text-center mb-0">
+                    Successful hole digging requires thoughtful preparation. I begin by surveying the area,
+                    checking for utilities, and measuring carefully. The physical work builds strength and
+                    endurance, while the planning aspect challenges problem-solving skills. Each completed
+                    hole is a testament to dedication and craftsmanship.
+                </p>
+            </section>
+
+            <!-- Second content row with image on right, text on left (reversed order on desktop) -->
+            <div class="row mb-5 align-items-center">
+                <!-- Image column - appears second on desktop (order-md-2) but first on mobile -->
+                <div class="col-md-6 mb-4 order-md-2">
+                    <!-- Image wrapper provides hover effects and overlay -->
+                    <div class="image-wrapper">
+                        <!-- Second hole digging image with responsive class and rounded corners -->
+                        <img src="~/img/diggingHoles2.jpg" class="img-fluid rounded-3 shadow-lg" alt="Completed backyard hole project">
+                    </div>
+                </div>
+                <!-- Text content column - appears first on desktop (order-md-1) but second on mobile -->
+                <div class="col-md-6 mb-4 order-md-1">
+                    <!-- White card with border and hover effect -->
+                    <div class="content-card p-4">
+                        <!-- Badge container -->
+                        <div class="icon-badge mb-3">
+                            <!-- Yellow/gold warning badge with dark text labeled "Expertise" -->
+                            <span class="badge bg-warning text-dark px-3 py-2">Expertise</span>
+                        </div>
+                        <!-- Section heading with primary color -->
+                        <h2 class="h3 mb-3 text-primary">Tools & Technique</h2>
+                        <!-- Content paragraph describing tools and methods -->
+                        <p class="fs-5">
+                            Quality tools make all the difference. A reliable spade, proper safety equipment,
+                            and respect for the craft ensure both safety and satisfaction. Over time, I've
+                            refined my technique to work smarter, not harder, learning to read soil composition
+                            and adapt my approach accordingly.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conclusion section with brown gradient background and white text -->
+            <section class="conclusion-section p-5 rounded-3 text-center">
+                <!-- Section heading in white (overridden from default black) -->
+                <h2 class="h2 mb-4 text-white">More Than Just Holes</h2>
+                <!-- Concluding paragraph in white text, centered -->
+                <p class="fs-5 text-white mb-0">
+                    This hobby has taught me invaluable lessons about persistence, planning, and the satisfaction
+                    of manual labor. It's a reminder that sometimes the simplest activities can bring the greatest
+                    sense of accomplishment. Each project connects me to the land and provides a tangible result
+                    that I can be proud of.
+                </p>
+            </section>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,93 @@
+﻿<!--Cameron Webb, Calculator.cshtml-->
+
+@{
+    // Sets the page title that appears in the browser tab and is used in the _Layout
+    ViewData["Title"] = "Cost Calculator";
+}
+
+<!-- Main container with vertical margin (my-5 = margin top and bottom) -->
+<div class="container my-5">
+    <div class="row">
+        <!-- Column that takes 8/12 width on large screens and centers horizontally -->
+        <div class="col-lg-8 mx-auto">
+
+            <!-- Header section for the calculator -->
+            <div class="calculator-header text-center mb-5">
+                <!-- Main heading with large display font, bold weight, and bottom margin -->
+                <h1 class="display-4 fw-bold mb-3">Hole Digging Tutorial Calculator</h1>
+                <!-- Subtitle with lead paragraph styling -->
+                <p class="lead">Calculate the cost for personalized hole digging tutoring sessions</p>
+            </div>
+
+            <!-- Main calculator card with padding, rounded corners, and large shadow -->
+            <div class="calculator-card p-5 rounded-3 shadow-lg">
+
+                <!-- Hours input section with bottom margin -->
+                <div class="mb-4">
+                    <!-- Label for hours input field -->
+                    <label for="hoursInput" class="form-label fs-5 fw-semibold">Number of Hours Needed:</label>
+                    <!-- Number input field - allows decimals (step="0.5"), minimum value of 0 -->
+                    <input type="number" class="form-control form-control-lg" id="hoursInput"
+                           placeholder="Enter number of hours" min="0" step="0.5">
+                    <!-- Error message container - initially hidden, displayed by JavaScript on validation failure -->
+                    <div id="hoursError" class="invalid-feedback d-block"></div>
+                </div>
+
+                <!-- Rate per hour display section -->
+                <div class="mb-4">
+                    <!-- Label for rate display -->
+                    <label for="rateInput" class="form-label fs-5 fw-semibold">Rate Per Hour:</label>
+                    <!-- Input group to display dollar sign with rate -->
+                    <div class="input-group input-group-lg">
+                        <!-- Dollar sign prepended to input -->
+                        <span class="input-group-text">$</span>
+                        <!-- Read-only input showing the hourly rate -->
+                        <input type="text" class="form-control" id="rateInput" value="75.00" readonly>
+                    </div>
+                    <!-- Small descriptive text below the rate -->
+                    <small class="text-muted">Professional hole digging instruction rate</small>
+                </div>
+
+                <!-- Calculate button section - centered with bottom margin -->
+                <div class="text-center mb-4">
+                    <!-- Button that triggers calculation when clicked (handled by calculator.js) -->
+                    <button id="calculateBtn" class="btn btn-primary btn-lg px-5 py-3">
+                        Calculate Total Cost
+                    </button>
+                </div>
+
+                <!-- Results display section with padding and rounded corners -->
+                <div class="result-section p-4 rounded-3">
+                    <!-- Label for total cost output -->
+                    <label class="form-label fs-5 fw-semibold">Total Cost:</label>
+                    <!-- Input group to display dollar sign with calculated total -->
+                    <div class="input-group input-group-lg">
+                        <!-- Dollar sign prepended to output -->
+                        <span class="input-group-text">$</span>
+                        <!-- Read-only output field displaying the calculated total (updated by JavaScript) -->
+                        <input type="text" class="form-control fs-3 fw-bold" id="totalOutput"
+                               value="0.00" readonly>
+                    </div>
+                </div>
+
+                <!-- Information box showing what students will learn -->
+                <div class="info-box mt-4 p-3 rounded">
+                    <!-- Info box heading -->
+                    <h5 class="mb-2">What You'll Learn:</h5>
+                    <!-- Unordered list of learning outcomes -->
+                    <ul class="mb-0">
+                        <li>Proper digging techniques and posture</li>
+                        <li>Soil analysis and preparation</li>
+                        <li>Tool selection and maintenance</li>
+                        <li>Safety protocols and best practices</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <!-- Links the calculator.js file that contains jQuery code for form validation and calculation -->
+    <script src="~/js/calculator.js"></script>
+}

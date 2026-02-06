@@ -1,0 +1,94 @@
+﻿<!--Cameron Webb, _Layout.cshtml-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding for the document -->
+    <meta charset="utf-8" />
+    
+    <!-- Responsive viewport settings for mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Dynamic page title using Razor syntax -->
+    <title>@ViewData["Title"] - Holes</title>
+    
+    <!-- Favicon (browser tab icon) -->
+    <link rel="icon" type="image/png" href="~/img/houseIcon.png" />
+    
+    <!-- Import map for module loading (currently empty) -->
+    <script type="importmap"></script>
+    
+    <!-- Bootstrap CSS framework for styling and layout -->
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    
+    <!-- Custom site-wide CSS with version appending for cache busting -->
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    
+    <!-- Project-specific scoped CSS styles -->
+    <link rel="stylesheet" href="~/MIssion05Assignment.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <!-- Site header containing navigation -->
+    <header>
+        <!-- Bootstrap navigation bar - responsive, light theme with shadow -->
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">
+                <!-- Brand/logo link that navigates to home page -->
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">My Hobbies</a>
+                
+                <!-- Mobile hamburger menu toggle button -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <!-- Collapsible navigation menu -->
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <!-- Home navigation link -->
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                        </li>
+                        <!-- Calculator navigation link -->
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Calculator">Calculator</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Main content container -->
+    <div class="container">
+        <!-- Main content area with padding at bottom -->
+        <main role="main" class="pb-3">
+            <!-- Renders the content from individual views (Index.cshtml, Calculator.cshtml, etc.) -->
+            @RenderBody()
+        </main>
+    </div>
+    
+    <!-- Site footer -->
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            <!-- Copyright notice -->
+            &copy; 2026 - Built by Cameron Webb
+        </div>
+    </footer>
+    
+    <!-- jQuery library from CDN (Content Delivery Network) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Local jQuery library (backup if CDN fails) -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    
+    <!-- Bootstrap JavaScript bundle (includes Popper.js for dropdowns, tooltips, etc.) -->
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom site-wide JavaScript with version appending -->
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    
+    <!-- Renders page-specific scripts defined in individual views using section Scripts -->
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
